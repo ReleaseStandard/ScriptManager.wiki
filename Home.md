@@ -40,31 +40,30 @@ Maybe more feature if you are in a more recent version of android check [here](h
 # this is a mksh script
 msg_count=0;
 
-myCustomHandler() {
+function smsReceived() {
    from="$1";
    body="$2";
    ((msg_count=msg_count+1));
-   echo "Message $body received from $from";
+   echo "Message \"$body\" received from $from";
 }
 
-echo "handler registration";
-handle_msg_recv myCustomHandler
+echo "Script execution";
 echo "DONE";
 
 ```
 Output
 ```
-handler registration
+Script execution
 DONE
-Message hi there received from +33600000000
-Message yeah that's great from +33600000000
+Message "hi there" received from +33600000000
+Message "yeah that's great" received from +33600000000
 ```
 ### API reference
 Receive sms
 ```bash
-myCustomHandler() {
+function smsReceived() {
    from="$1";
    body="$2";
-   echo "Message $body received from $from";
+   echo "Message \"$body\" received from $from";
 }
 ```
