@@ -38,9 +38,12 @@ Maybe more feature if you are in a more recent version of android check [here](h
 ### Quick start
 ```bash
 # this is a mksh script
+msg_count=0;
+
 myCustomHandler() {
    from="$1";
    body="$2";
+   ((msg_count=msg_count+1));
    echo "Message $body received from $from";
 }
 
