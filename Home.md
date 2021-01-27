@@ -30,8 +30,8 @@ BSD: dd du grep
 toolbox: df getevent iftop ioctl ionice log ls lsof mount nandread newfs_msdos ps prlimit renice sendevent start stop top uptime watchprops
 toybox (0.5.2-ish): acpi basename blockdev bzcat cal cat chcon chgrp chmod chown chroot cksum clear comm cmp cp cpio cut date dirname dmesg dos2unix echo env expand expr fallocate false find free getenforce getprop groups head hostname hwclock id ifconfig inotifyd insmod kill load_policy ln logname losetup lsmod lsusb md5sum mkdir mknod mkswap mktemp modinfo more mountpoint mv netstat nice nl nohup od paste patch pgrep pidof pkill pmap printenv printf pwd readlink realpath restorecon rm rmdir rmmod route runcon sed seq setenforce setprop setsid sha1sum sleep sort split stat strings swapoff swapon sync sysctl tac tail tar taskset tee time timeout touch tr true truncate umount uname uniq unix2dos usleep vmstat wc which whoami xargs yes
 ```
-plus mksh builtin<br />
-plus scriptmanager handlers<br />
+plus [mksh builtins](https://linux.die.net/man/1/mksh)<br />
+plus [scriptmanager handlers](https://github.com/ReleaseStandard/ScriptManager/wiki/API)<br />
 Maybe more feature if you are in a more recent version of android check [here](https://android.googlesource.com/platform/system/core/+/master/shell_and_utilities/README.md).<br />
 
 ## Scripting layer API
