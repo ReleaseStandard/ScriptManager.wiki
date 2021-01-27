@@ -1,6 +1,6 @@
-# Scriptmanager documentation
 ## Keywords
-mksh,noroot,receive sms,android 6+,gui
+mksh noroot receive sms android 6+ gui
+
 ## Description
 Scriptmanager is a frontend to launch [mksh](https://linux.die.net/man/1/mksh) scripts, it also can be used to schedule, repeat scripts at a given time. It will start in background, just like a cronjob. Tools avaliable to build your scripts are avaliable [here](https://android.googlesource.com/platform/system/core/+/master/shell_and_utilities/README.md) plus scriptmanager API. We offer an mksh API as a collection of handlers that may be implemented (see below documentation and examples).
 
@@ -58,12 +58,5 @@ DONE
 Message "hi there" received from +33600000000
 Message "yeah that's great" received from +33600000000
 ```
-### API reference
-Receive sms
-```bash
-function smsReceived() {
-   from="$1";
-   body="$2";
-   echo "Message \"$body\" received from $from";
-}
-```
+Here are some [examples](https://github.com/ReleaseStandard/ScriptManagerSamples).
+If you need more information, check complete API.
