@@ -1,4 +1,5 @@
 # API reference
+To receive an event in your script, you have to implement corresponding callback.
 ## SMS
 ### Receive sms
 ```bash
