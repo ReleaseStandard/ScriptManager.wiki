@@ -33,6 +33,7 @@ toybox (0.5.2-ish): acpi basename blockdev bzcat cal cat chcon chgrp chmod chown
 plus [mksh builtins](https://linux.die.net/man/1/mksh)<br />
 plus [scriptmanager handlers](https://github.com/ReleaseStandard/ScriptManager/wiki/API)<br />
 Maybe more feature if you are in a more recent version of android check [here](https://android.googlesource.com/platform/system/core/+/master/shell_and_utilities/README.md).<br />
+Other utilities with [termux](https://github.com/termux).<br />
 
 ## Scripting layer API
 ### Quick start
