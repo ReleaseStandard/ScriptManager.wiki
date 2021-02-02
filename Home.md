@@ -8,7 +8,7 @@ Scriptmanager is a frontend to launch [mksh](https://linux.die.net/man/1/mksh) s
 ### Why another script manager ?
 Because there is a need to open capabilities of android system under command line.<br />
 In various cases it can be useful (eg: sysadmin tasks launched from phone).<br />
-Some project already exists [SL4A](https://android.googlesource.com/platform/external/sl4a/) but they require a system build of AOSP. Since it's not possible to do that on all phones, scriptmanager need to be runnable without root.
+Some project already exists [SL4A](https://android.googlesource.com/platform/external/sl4a/) but they seem quite outdated. Also they don't have a nice gui to schedule and launch.
 
 ## Compatiblity
 ### Application
