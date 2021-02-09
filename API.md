@@ -22,3 +22,8 @@ smsSend $to "$body";
 ```
 ```
 ```
+### Activate wifi
+```bash
+state="true";
+activateWifi $state;
+```
