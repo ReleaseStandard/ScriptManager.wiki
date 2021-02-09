@@ -1,6 +1,6 @@
 # API reference
 To receive an event in your script, you have to implement corresponding callback.
-## SMS
+## Callbacks that may be implemented
 ### Receive sms
 ```bash
 function smsReceived() {
@@ -12,4 +12,13 @@ function smsReceived() {
 ```
 Message "hi" received from +33600000000
 Message "another" received from +33600000000
+```
+## Functions that can be used in scripts
+### Send sms
+```bash
+to="+33600000000";
+body="hi there";
+smsSend $to "$body";
+```
+```
 ```
