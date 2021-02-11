@@ -1,4 +1,3 @@
-## Keywords
 mksh noroot receive sms android 6+ gui
 
 ## Description
