@@ -13,18 +13,6 @@ Some project already exists [SL4A](https://android.googlesource.com/platform/ext
 ### Usages
 Sysadmin will find it trivial in a first way but combinated with others toolboxes, we believe that it will fit this use case.
 
-## Compatiblity
-### Application
-Inside, we use tools below:
-<table>
-<th><td>name</td><td>android version</td></th>
-<tr><td></td><td>mksh</td><td>Android 4.0 (IceCreamSandwich)</td></tr>
-<tr><td></td><td>cat</td><td>Android 2.3 (Gingerbread)</td></tr>
-<tr><td></td><td>printf</td><td>Android 6.0 (Marshmallow)</td></tr>
-<tr><td></td><td>kill</td><td>Android 2.3 (Gingerbread)</td></tr>
-</table>
-So you application require android 6+ to be compatible. 
-
 ### Scripts
 What about compatibility of scripts in the application ? <br />
 Depends of what tools you're using. Since we need Android 6+ avaliable tools for scripts are:
