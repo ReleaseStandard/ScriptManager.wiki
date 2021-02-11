@@ -9,7 +9,8 @@ Inside, we use tools below:
 <tr><td></td><td>kill</td><td>Android 2.3 (Gingerbread)</td></tr>
 </table>
 So you application require android 6+ to be compatible. 
-### Scripts
+
+## Scripts
 What about compatibility of scripts in the application ? <br />
 Depends of what tools you're using. Since we need Android 6+ avaliable tools for scripts are:
 ```bash
