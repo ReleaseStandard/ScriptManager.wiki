@@ -29,3 +29,10 @@ activateWifi $state;
 ```
 ```
 ```
+### Activate bluetooth
+```bash
+state="true";
+activateBluetooth $state;
+```
+```
+```
