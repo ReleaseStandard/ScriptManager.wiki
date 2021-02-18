@@ -22,3 +22,9 @@ plus [mksh builtins](https://linux.die.net/man/1/mksh)<br />
 plus [scriptmanager handlers](https://github.com/ReleaseStandard/ScriptManager/wiki/API)<br />
 Maybe more feature if you are in a more recent version of android check [here](https://android.googlesource.com/platform/system/core/+/master/shell_and_utilities/README.md).<br />
 Other utilities with [termux](https://github.com/termux).<br />
+
+## Sh API
+What about compatibility of function in the sh API ?<br />
+They follow the same compatility rules as regular android application<br />
+For example: to receive sms we use android.provider.Telephony.SMS_RECEIVED added in API 19 (Android 4.4+)<br />
+So scripts that you write will be compatible Android 4.4+ for sms reception.<br />

@@ -13,26 +13,3 @@ function smsReceived() {
 Message "hi" received from +33600000000
 Message "another" received from +33600000000
 ```
-## Functions that can be used in scripts
-### Send sms
-```bash
-to="+33600000000";
-body="hi there";
-smsSend $to "$body";
-```
-```
-```
-### Activate wifi
-```bash
-state="true";
-activateWifi $state;
-```
-```
-```
-### Activate bluetooth
-```bash
-state="true";
-activateBluetooth $state;
-```
-```
-```
