@@ -37,4 +37,4 @@ Message "hi there" received from +33600000000
 Message "yeah that's great" received from +33600000000
 ```
 Here are some [examples](https://github.com/ReleaseStandard/ScriptManagerSamples).<br />
-If you need more information, check complete [API](https://github.com/ReleaseStandard/ScriptManager/wiki/API).
+If you need more information, check complete [API](wiki/API).
